@@ -9,7 +9,7 @@
 
 ## 2. Ссылка на репозиторий
 
-ВСТАВЬТЕ ССЫЛКУ
+https://github.com/Rybolovli/lab2-Rybolovleva
 
 ## 3. Листинги модулей
 
